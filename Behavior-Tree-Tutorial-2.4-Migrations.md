@@ -1,0 +1,3 @@
+*Migrations* allow the loading of older behavior tree yaml files that contain nodes that were modified in the meantime. For example when a node class was moved into a different module or renamed, options were added/renamed/removed or inputs/outputs were added. 
+
+Whenever you [write a new node](/Behavior-Tree-Tutorial-1.4-Writing-a-Node) you have the option to create a migration alongside it. This migration file ***must*** have the same filename as the file in which you save you new node and ***must*** be put into a ***migrations*** subfolder next to the new node file. For example the migrations for the nodes/constant.py module can be found in the nodes/migrations/constant.py file.
