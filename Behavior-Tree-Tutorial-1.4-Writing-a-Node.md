@@ -3,9 +3,16 @@ In this tutorial you will learn how to write your own specialized behavior tree 
 ## The *Node* class ##
 This is the base class for Behavior Tree nodes. It handles the general BT Behavior. Each node has a set of inputs, outputs and options. These are the data edges that go in, come out ad the parameters that can be set.  The `tick()` method is called on every *tick*. The *tick* is the fundamental organizational method of the behavior tree. Each cycle a *tick* is sent down the tree from the root node. The tree is then traversed based on the control flow. A node in the BT can either be a pure "node" be of one of the subclasses: *Leaf*, *Decorator* and *FlowControl*.
 
-Any node that subclasses *Node* or one of the [*Leaf*, *Decorator* and *FlowControl* subclasses](#leaf-decorator-and-flowcontrol-subclasses) must implement the following methods:
-* The *define_bt_node* decorator ##
-* *Leaf*, *Decorator* and *FlowControl* subclasses ##
+Any node that subclasses *Node* or one of the *_Leaf_*, *_Decorator_* and *_FlowControl_* subclasses must implement the following methods:
+* The *define_bt_node* decorator
+* _do_setup(self)
+* _do_tick(self):
+* _do_shutdown(self):
+* _do_reset(self):
+* _do_untick(self):
+
+Optionally you _should_ provide a way to calculate a utility cost for the operation the node performs by implementing
+* _do_calculate_utility(self):
 
 ## Create your first stump ##
 **NOTE!**: Please also refer to the in package documentation that is basically telling you how to do this. This is just the "please tell me everything walkthrough"
