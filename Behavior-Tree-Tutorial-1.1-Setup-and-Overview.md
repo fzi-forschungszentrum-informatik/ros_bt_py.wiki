@@ -1,8 +1,6 @@
 # Setting things up 
 Start by following the install instructions given in the repo readme.
 
-You can also use the [behavior_tree environment config](https://ids-git.fzi.de/core/robot_folders_environments/-/blob/master/behavior_tree/behavior_tree.yaml) or the [capabilities environment config](https://ids-git.fzi.de/core/robot_folders_environments/-/blob/master/behavior_tree/capabilities.yaml) to play with [bt_capabilities](https://ids-git.fzi.de/ros/bt_capabilities). There is also a [legacy simulation config](https://ids-git.fzi.de/core/robot_folders_environments/-/blob/master/behavior_tree/behavior_tree_simul_legacy.yaml) that checks out the kobuki and simple robot simulator as well - however it uses a legacy branch of ros_bt_py that is not actively developed anymore.
-
 # Getting things started
 To Quote NBs Thesis:
 > To start using the editor, three requirements must be met: First, a tree_node must be
@@ -45,4 +43,4 @@ always shows the state of a tree_node – there is no buffering of editing actio
 There are two spaces that display data on the currently selected
 Node and Data Wiring.
 
-Well done! The Editor is running. Continue by [creating your first behavior tree](../Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)
+Well done! The Editor is running. Continue by [creating your first behavior tree](Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)

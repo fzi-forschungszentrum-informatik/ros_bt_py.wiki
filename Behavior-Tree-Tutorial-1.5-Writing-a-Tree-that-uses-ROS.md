@@ -121,4 +121,4 @@ There are of course some considerations, especially due to flow control. The Ser
 the state of the service node will likely be running, for a tick, even if the return result is send instantly. It is therefore encuraged to use actions as they are natively asynchonous
 
 ## What not to do
-Now that you have an idea how to write your nodes and trees, it is a good idea to talk about what I would advice [not to do when creating a tree](../Behavior-Tree-Tutorial-1.6-How-not-to-create-BTs-and-inheritance)
+Now that you have an idea how to write your nodes and trees, it is a good idea to talk about what I would advice [not to do when creating a tree](Behavior-Tree-Tutorial-1.6-How-not-to-create-BTs-and-inheritance)

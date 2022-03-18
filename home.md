@@ -16,20 +16,20 @@ Behavior Trees are awesome and can make your life so much easier. Especially wit
 But how to use this BT Lib to do amazing things?  Follow the Tutorial in this Wiki to learn about the BTs potential:
 
 #### Basics
-1. [Setup and Overview](../Behavior-Tree-Tutorial-1.1-Setup-and-Overview#setting-things-up)
-2. [Creating your first behavior tree](../Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)
-3. [Create a Package for your behaviors](../Behavior-Tree-Tutorial-1.3-Create-a-Package-for-your-Behaviors)
-4. [Writing a Node](../Behavior-Tree-Tutorial-1.4-Writing-a-Node)
-5. [Writing a Tree that uses ROS](../Behavior-Tree-Tutorial-1.5-Writing-a-Tree-that-uses-ROS)
-6. [How not to create BTs and inheritance](../Behavior-Tree-Tutorial-1.6-How-not-to-create-BTs-and-inheritance)
+1. [Setup and Overview](Behavior-Tree-Tutorial-1.1-Setup-and-Overview#setting-things-up)
+2. [Creating your first behavior tree](Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)
+3. [Create a Package for your behaviors](Behavior-Tree-Tutorial-1.3-Create-a-Package-for-your-Behaviors)
+4. [Writing a Node](Behavior-Tree-Tutorial-1.4-Writing-a-Node)
+5. [Writing a Tree that uses ROS](Behavior-Tree-Tutorial-1.5-Writing-a-Tree-that-uses-ROS)
+6. [How not to create BTs and inheritance](Behavior-Tree-Tutorial-1.6-How-not-to-create-BTs-and-inheritance)
 
 ### Advanced usage
-1. [Using OptionRefs](../Behavior-Tree-Tutorial-2.1-Using-OptionRefs)
-2. [OptionWirings](../Behavior-Tree-Tutorial-2.2-OptionWirings)
-3. [Parameterizing the ros_bt_py launchfile](../Behavior-Tree-Tutorial-2.3-Parameterizing-the-ros_bt_py-launchfile)
-4. [Controlling tree execution via service calls / launch file](../Behavior-Tree-Tutorial-2.4-Controlling-tree-execution)
-5. [Migrations](../Behavior-Tree-Tutorial-2.4-Migrations)
-6. [Subtrees](../Behavior-Tree-Tutorial-2.4-Migrations)
+1. [Using OptionRefs](Behavior-Tree-Tutorial-2.1-Using-OptionRefs)
+2. [OptionWirings](Behavior-Tree-Tutorial-2.2-OptionWirings)
+3. [Parameterizing the ros_bt_py launchfile](Behavior-Tree-Tutorial-2.3-Parameterizing-the-ros_bt_py-launchfile)
+4. [Controlling tree execution via service calls / launch file](Behavior-Tree-Tutorial-2.4-Controlling-tree-execution)
+5. [Migrations](Behavior-Tree-Tutorial-2.4-Migrations)
+6. [Subtrees](Behavior-Tree-Tutorial-2.4-Migrations)
 
 
 ## Examples and best practices ##

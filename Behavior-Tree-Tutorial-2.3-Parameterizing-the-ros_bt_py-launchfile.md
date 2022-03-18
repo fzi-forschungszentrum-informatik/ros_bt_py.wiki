@@ -1,6 +1,6 @@
 The `ros_bt_py.launch` launchfile can be parameterized in a few ways to enable easy integration in you behavior tree based project. One example is [the launchfile of the bt_capabilities project](https://ids-git.fzi.de/ros/bt_capabilities/-/blob/master/bt_capabilities/launch/bt_capabilities.launch).
 
-The following contains a complete example of the available parameters. The only required parameter is `additional_node_modules`, which can be set to `""` if no custom node modules are added. When you [add custom node modules](/Behavior-Tree-Tutorial-3-Writing-a-Node), please make sure that you do not forget the comma `,` at the end of the `additional_node_modules` list!
+The following contains a complete example of the available parameters. The only required parameter is `additional_node_modules`, which can be set to `""` if no custom node modules are added. When you [add custom node modules](Behavior-Tree-Tutorial-1.4-Writing-a-Node), please make sure that you do not forget the comma `,` at the end of the `additional_node_modules` list!
 ```xml
 <launch>
   <include file="$(find ros_bt_py)/launch/ros_bt_py.launch">

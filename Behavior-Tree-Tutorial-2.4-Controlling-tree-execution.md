@@ -29,7 +29,7 @@ uint8 SETUP_AND_SHUTDOWN = 7
 
 
 ## Launchfile arguments and parameters ##
-The [`ros_bt_py.launch` launchfile can be parameterized](/Parameterizing-the-ros_bt_py-launchfile) to load a default tree at startup.
+The [`ros_bt_py.launch` launchfile can be parameterized](Behavior-Tree-Tutorial-2.3-Parameterizing-the-ros_bt_py-launchfile) to load a default tree at startup.
 This can be accomplished by setting the following arguments:
 ```xml
 <arg name="load_default_tree" value="true" />
