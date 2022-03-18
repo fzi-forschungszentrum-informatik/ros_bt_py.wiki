@@ -75,4 +75,4 @@ You can load the finished tree form the example folders 03_hello_fallback.yaml
 
 ![fallback_example](uploads/d34227a469dac0ef2b1856395a05465d/fallback_example.png)
 
-Well done! Now that you have created your first trees, lets see how to create your own nodes by first [creating a package](../Behavior-Tree-Tutorial-1.3-Create-a-Package-for-your-Behaviors)
+Well done! Now that you have created your first trees, lets see how to create your own nodes by first [creating a package](Behavior-Tree-Tutorial-1.3-Create-a-Package-for-your-Behaviors)
