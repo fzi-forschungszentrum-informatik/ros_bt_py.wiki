@@ -29,7 +29,7 @@ $ roslaunch ros_bt_py ros_leaves.test
 -- There are many many nodes involved, increasing the complexity by a lot
 -- ....
 - So for a fairly simple issue of Outputting the results you used many nodes and are still not happy.
-_Please note that currently the output of the action node is nod used but replaced by a constant as there seems to be a bug. See iusse https://ids-git.fzi.de/ros/ros_bt_py/-/issues/142 about this_
+_Please note that currently the output of the action node is nod used but replaced by a constant as there seems to be a bug. See iusse 142 about this_
 
 ![overly_complicated_action](uploads/3c99df1d53f78a3c830289580ffb73fc/overly_complicated_action.png)
 
