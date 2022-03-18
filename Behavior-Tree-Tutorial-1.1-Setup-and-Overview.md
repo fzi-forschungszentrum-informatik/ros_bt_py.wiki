@@ -45,4 +45,4 @@ always shows the state of a tree_node – there is no buffering of editing actio
 There are two spaces that display data on the currently selected
 Node and Data Wiring.
 
-Well done! The Editor is running. Continue by [creating your first behavior tree](/Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)
+Well done! The Editor is running. Continue by [creating your first behavior tree](../Behavior-Tree-Tutorial-1.2-Creating-your-first-behavior-tree)

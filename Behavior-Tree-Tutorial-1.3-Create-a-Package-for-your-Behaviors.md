@@ -57,4 +57,4 @@ $ touch src/tutorial_behaviors/nodes/__init__.py
 for good measure you should now compile the workspace and run linter checks to see if you have any critical errors before you begin writing your own nodes.
 
 # Write node modules
-Next you need to [write your nodes](/Behavior-Tree-Tutorial-1.4-Writing-a-Node).
+Next you need to [write your nodes](../Behavior-Tree-Tutorial-1.4-Writing-a-Node).

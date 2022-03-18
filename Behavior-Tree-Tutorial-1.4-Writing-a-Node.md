@@ -204,4 +204,7 @@ class ChildSelector(Node):
 - Please note that the tree assumed the presence of a tutorial package with the child selector node at  "tutorial_behaviors.nodes.ChildSelector"
 
 ## Loading the Node automatically
-You can use the [launch file](/Behavior-Tree-Tutorial-2.3-Parameterizing-the-ros_bt_py-launchfile) to load nodes automatically during startup
+You can use the [launch file](../Behavior-Tree-Tutorial-2.3-Parameterizing-the-ros_bt_py-launchfile) to load nodes automatically during startup
+
+## Use ROS ##
+Now that you have nodes in packages and a whole tree, you will want to start [writing a Tree that uses ROS](../Behavior-Tree-Tutorial-1.5-Writing-a-Tree-that-uses-ROS)
